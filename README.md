@@ -2,9 +2,9 @@
 
 ## Overview
 
-This sample demonstrates how to bind a Syncfusion Blazor DataGrid to an `ObservableCollection` data source. The implementation shows how collection-level changes are automatically reflected in the grid when items are added to or removed from the underlying data source. This approach is useful for applications that need to keep the UI synchronized with dynamic in-memory data without manually rebinding or refreshing the DataGrid after every collection update.
+This sample demonstrates how to bind a [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) component to an `ObservableCollection` data source. The implementation shows how collection-level changes are automatically reflected in the grid when items are added to or removed from the underlying data source. This approach is useful for applications that need to keep the UI synchronized with dynamic in-memory data without manually rebinding or refreshing the DataGrid after every collection update.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Blazor DataGrid as the primary data presentation component.
 - Binds the grid data source to an `ObservableCollection`, enabling automatic UI updates when the collection changes.
@@ -13,38 +13,34 @@ This sample demonstrates how to bind a Syncfusion Blazor DataGrid to an `Observa
 
 ## Prerequisites
 
-* Visual Studio 2022  or Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open `BindWithObservableCollection.sln` in Visual Studio 2022.
-3. Restore the NuGet packages.
-4. Build the solution.
-5. Run the application.
-6. Navigate to the page that hosts the Syncfusion Blazor DataGrid sample.
-7. Perform record add or delete operations and observe how the grid automatically reflects changes made to the underlying observable collection.
+* Checkout this project to a location in your disk.
+* Open the project (`BindWithObservableCollection.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
+cd Blazor-DataGrid-DataBinding-ObservableCollection
 dotnet restore
 dotnet run
 ```
 
-## Project Structure
+Open the URL displayed in the terminal after the application starts.
 
-- `Pages/` — Contains the page that renders and hosts the Syncfusion Blazor DataGrid sample.
-- `Data/` — Contains the data model and observable collection source used by the grid.
-- `Program.cs` — Configures application services and startup behavior for the Blazor application.
-
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
