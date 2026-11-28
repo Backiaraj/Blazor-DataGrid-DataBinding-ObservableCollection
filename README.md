@@ -9,7 +9,6 @@ This sample demonstrates how to bind a [Blazor DataGrid](https://www.syncfusion.
 - Uses the Syncfusion Blazor DataGrid as the primary data presentation component.
 - Binds the grid data source to an `ObservableCollection`, enabling automatic UI updates when the collection changes.
 - Demonstrates notification-based data updates for create and delete operations performed on the underlying collection.
-- Uses strongly typed data models from the project's `Data` folder to populate grid records.
 
 ## Prerequisites
 
